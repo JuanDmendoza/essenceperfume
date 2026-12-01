@@ -1,0 +1,44 @@
+{
+  "quienesSomos": {
+    "etiqueta": "Nuestra historia",
+    "titulo": "¿Quiénes somos?",
+    "resumen": "Somos una perfumería colombiana que selecciona fragancias originales de casas diseñadoras y árabes, para que encuentres un aroma con el que te sientas tú.",
+    "parrafos": [
+      "Somos una perfumería colombiana que selecciona fragancias originales de casas diseñadoras y árabes, para que encuentres un aroma con el que te sientas tú.",
+      "Creemos que un perfume es parte de la identidad de quien lo usa. Por eso curamos un catálogo reducido de fragancias elegidas por su estela, su duración y su carácter, y te acompañamos personalmente por WhatsApp hasta dar con la indicada.",
+      "Trabajamos solo con productos auténticos y sellados, y los enviamos con empaque protegido a todo el país."
+    ],
+    "boton": "Conoce más",
+    "imagen": ""
+  },
+  "mision": {
+    "titulo": "Misión",
+    "texto": "Acercar fragancias originales y de alta calidad a todos los rincones de Colombia, con una asesoría cercana y honesta que ayude a cada persona a elegir el aroma que mejor la represente."
+  },
+  "vision": {
+    "titulo": "Visión",
+    "texto": "Ser reconocidos como la perfumería de confianza de Colombia: un referente en autenticidad, curaduría y servicio personalizado, que hace de comprar un perfume una experiencia memorable."
+  },
+  "valores": [
+    {
+      "icono": "verified",
+      "titulo": "Autenticidad",
+      "texto": "Solo vendemos fragancias originales y selladas."
+    },
+    {
+      "icono": "chat_bubble_outline",
+      "titulo": "Cercanía",
+      "texto": "Te asesoramos de persona a persona, sin afanes."
+    },
+    {
+      "icono": "auto_awesome",
+      "titulo": "Curaduría",
+      "texto": "Un catálogo reducido, elegido con criterio."
+    },
+    {
+      "icono": "local_shipping",
+      "titulo": "Compromiso",
+      "texto": "Tu pedido llega protegido y a tiempo."
+    }
+  ]
+}

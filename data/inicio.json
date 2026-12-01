@@ -1,0 +1,51 @@
+{
+  "hero": {
+    "etiqueta": "Colección exclusiva",
+    "titulo": "Descubre tu aroma ideal",
+    "descripcion": "Una selección curada de perfumes originales de casas diseñadoras y árabes, elegidos por su estela y carácter. Asesoría directa y envíos a toda Colombia.",
+    "boton": "Explorar catálogo",
+    "imagen": ""
+  },
+  "secciones": [
+    {
+      "titulo": "Masculino",
+      "categoria": "masculino",
+      "boton": "Ver más de masculino",
+      "destacados": []
+    },
+    {
+      "titulo": "Mujer",
+      "categoria": "femenino",
+      "boton": "Ver más de mujer",
+      "destacados": []
+    },
+    {
+      "titulo": "Unisex",
+      "categoria": "unisex",
+      "boton": "Ver más de unisex",
+      "destacados": []
+    }
+  ],
+  "beneficios": [
+    {
+      "icono": "verified",
+      "titulo": "100% originales",
+      "texto": "Fragancias auténticas y selladas de casas diseñadoras y árabes."
+    },
+    {
+      "icono": "chat_bubble_outline",
+      "titulo": "Asesoría personalizada",
+      "texto": "Te ayudamos a elegir tu aroma ideal directamente por WhatsApp."
+    },
+    {
+      "icono": "local_shipping",
+      "titulo": "Envíos seguros a todo el país",
+      "texto": "Empaque protegido y despacho rápido a toda Colombia."
+    },
+    {
+      "icono": "auto_awesome",
+      "titulo": "Catálogo curado",
+      "texto": "Selección exclusiva de las fragancias más buscadas."
+    }
+  ]
+}

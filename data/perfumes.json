@@ -1,0 +1,252 @@
+[
+  {
+    "slug": "club-de-nuit-intense-man",
+    "marca": "Armaf",
+    "nombre": "Club De Nuit Intense Man",
+    "genero": "masculino",
+    "paraRegalar": true,
+    "popularidad": 1,
+    "nuevo": false,
+    "etiquetas": [
+      "Cítrico",
+      "Amaderado",
+      "Ahumado"
+    ],
+    "descripcion": "Una fragancia amaderada especiada de carácter inconfundible. Abre con una chispa vibrante de limón y piña que evoluciona hacia un corazón floral ahumado y un fondo profundo de abedul y ámbar gris.",
+    "presentaciones": [
+      {
+        "ml": 50,
+        "precio": 160000,
+        "precioOferta": 125000
+      },
+      {
+        "ml": 100,
+        "precio": 230000,
+        "precioOferta": 175000
+      }
+    ],
+    "notas": {
+      "salida": "Limón siciliano, piña, bergamota, grosella negra, manzana",
+      "corazon": "Abedul ahumado, jazmín, rosa",
+      "fondo": "Almizcle, ámbar gris, pachulí, vainilla"
+    },
+    "imagenes": []
+  },
+  {
+    "slug": "khamrah-qahwa",
+    "marca": "Lattafa",
+    "nombre": "Khamrah Qahwa",
+    "genero": "unisex",
+    "paraRegalar": false,
+    "popularidad": 2,
+    "nuevo": true,
+    "etiquetas": [
+      "Especiado",
+      "Vainilla",
+      "Café"
+    ],
+    "descripcion": "Un gourmand cálido y envolvente donde el café tostado se funde con especias orientales, praliné y una base cremosa de vainilla.",
+    "presentaciones": [
+      {
+        "ml": 100,
+        "precio": 215000
+      }
+    ],
+    "notas": {
+      "salida": "Canela, cardamomo, jengibre",
+      "corazon": "Café arábica, praliné, flores blancas",
+      "fondo": "Vainilla, tonka, benjuí, almizcle"
+    },
+    "imagenes": []
+  },
+  {
+    "slug": "yara-eau-de-parfum",
+    "marca": "Lattafa",
+    "nombre": "Yara Eau de Parfum",
+    "genero": "femenino",
+    "paraRegalar": true,
+    "popularidad": 3,
+    "nuevo": false,
+    "etiquetas": [
+      "Floral",
+      "Dulce",
+      "Cremoso"
+    ],
+    "descripcion": "Delicada y luminosa. Orquídea y heliotropo sobre un fondo cremoso de vainilla y frutas tropicales que deja una estela suave y femenina.",
+    "presentaciones": [
+      {
+        "ml": 100,
+        "precio": 195000,
+        "precioOferta": 158000
+      }
+    ],
+    "notas": {
+      "salida": "Orquídea, heliotropo, mandarina",
+      "corazon": "Acorde gourmand, frutas tropicales",
+      "fondo": "Vainilla, almizcle, sándalo"
+    },
+    "imagenes": []
+  },
+  {
+    "slug": "amber-oud-gold-edition",
+    "marca": "Al Haramain",
+    "nombre": "Amber Oud Gold Edition",
+    "genero": "unisex",
+    "paraRegalar": true,
+    "popularidad": 4,
+    "nuevo": false,
+    "etiquetas": [
+      "Frutal",
+      "Ámbar",
+      "Almizcle"
+    ],
+    "descripcion": "Dulce, frutal y profundamente ambarado. Una firma olfativa intensa con gran proyección y duración excepcional.",
+    "presentaciones": [
+      {
+        "ml": 120,
+        "precio": 285000
+      }
+    ],
+    "notas": {
+      "salida": "Bergamota, melón, piña",
+      "corazon": "Notas verdes, ámbar",
+      "fondo": "Almizcle, vainilla, maderas"
+    },
+    "imagenes": []
+  },
+  {
+    "slug": "supremacy-not-only-intense",
+    "marca": "Afnan",
+    "nombre": "Supremacy Not Only Intense",
+    "genero": "masculino",
+    "paraRegalar": false,
+    "popularidad": 5,
+    "nuevo": true,
+    "etiquetas": [
+      "Grosella",
+      "Musgo"
+    ],
+    "descripcion": "Frutal y chipre a la vez: grosella negra y bergamota abren paso a un corazón de abedul y un fondo de musgo de roble elegante y persistente.",
+    "presentaciones": [
+      {
+        "ml": 100,
+        "precio": 240000
+      }
+    ],
+    "notas": {
+      "salida": "Grosella negra, bergamota, manzana",
+      "corazon": "Abedul, pachulí, jazmín",
+      "fondo": "Musgo de roble, ámbar gris, almizcle"
+    },
+    "imagenes": []
+  },
+  {
+    "slug": "porto-neroli",
+    "marca": "Maison Alhambra",
+    "nombre": "Porto Neroli",
+    "genero": "unisex",
+    "paraRegalar": false,
+    "popularidad": 6,
+    "nuevo": false,
+    "etiquetas": [
+      "Neroli",
+      "Cítrico",
+      "Fresco"
+    ],
+    "descripcion": "Un soplo mediterráneo: neroli, bergamota y limón sobre un fondo luminoso de ámbar y almizcle blanco.",
+    "presentaciones": [
+      {
+        "ml": 80,
+        "precio": 185000,
+        "precioOferta": 145000
+      }
+    ],
+    "notas": {
+      "salida": "Bergamota, limón, mandarina",
+      "corazon": "Neroli, flor de azahar, lavanda",
+      "fondo": "Ámbar, almizcle blanco"
+    },
+    "imagenes": []
+  },
+  {
+    "slug": "club-de-nuit-woman",
+    "marca": "Armaf",
+    "nombre": "Club De Nuit Woman",
+    "genero": "femenino",
+    "paraRegalar": true,
+    "popularidad": 7,
+    "nuevo": false,
+    "etiquetas": [
+      "Rosa",
+      "Pachulí",
+      "Elegante"
+    ],
+    "descripcion": "Chipre floral sofisticado. Rosa y geranio sobre un fondo de pachulí y vainilla que transmite elegancia atemporal.",
+    "presentaciones": [
+      {
+        "ml": 105,
+        "precio": 190000
+      }
+    ],
+    "notas": {
+      "salida": "Naranja, toronja, bergamota",
+      "corazon": "Rosa, geranio, jazmín",
+      "fondo": "Pachulí, vainilla, almizcle"
+    },
+    "imagenes": []
+  },
+  {
+    "slug": "hawas-ice-for-him",
+    "marca": "Rasasi",
+    "nombre": "Hawas Ice For Him",
+    "genero": "masculino",
+    "paraRegalar": false,
+    "popularidad": 8,
+    "nuevo": true,
+    "etiquetas": [
+      "Acuático",
+      "Menta",
+      "Ámbar"
+    ],
+    "descripcion": "Frescura helada y acuática con un toque de menta y manzana, asentada sobre un fondo ambarado y almizclado.",
+    "presentaciones": [
+      {
+        "ml": 100,
+        "precio": 225000
+      }
+    ],
+    "notas": {
+      "salida": "Manzana, bergamota, menta",
+      "corazon": "Notas acuáticas, ciruela, cardamomo",
+      "fondo": "Ámbar gris, almizcle, maderas"
+    },
+    "imagenes": []
+  },
+  {
+    "slug": "delilah",
+    "marca": "Maison Alhambra",
+    "nombre": "Delilah",
+    "genero": "femenino",
+    "paraRegalar": true,
+    "popularidad": 9,
+    "nuevo": true,
+    "etiquetas": [
+      "Rosa",
+      "Lichi",
+      "Almizcle"
+    ],
+    "descripcion": "Romántica y luminosa: rosa turca y lichi jugoso sobre un fondo suave de vainilla y almizcle. Una fragancia femenina para el día a día.",
+    "presentaciones": [
+      {
+        "ml": 100,
+        "precio": 175000
+      }
+    ],
+    "notas": {
+      "salida": "Lichi, ruibarbo, bergamota",
+      "corazon": "Rosa turca, peonía",
+      "fondo": "Vainilla, almizcle, cachemira"
+    },
+    "imagenes": []
+  }
+]
