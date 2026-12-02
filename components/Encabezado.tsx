@@ -5,7 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname, useSearchParams } from "next/navigation";
 import { Suspense, useState } from "react";
-import { useFavoritos } from "@/lib/favoritos";
+import { useCarrito } from "@/lib/carrito";
 import logo from "@/public/logo.png";
 import { Icono } from "./iconos";
 
@@ -60,18 +60,18 @@ function EnlacesEscritorioActivos() {
   return <EnlacesEscritorio activo={useEnlaceActivo()} />;
 }
 
-function BotonFavoritos() {
-  const { favoritos } = useFavoritos();
+function BotonCarrito() {
+  const { total } = useCarrito();
   return (
     <Link
-      href="/favoritos"
-      aria-label={`Favoritos (${favoritos.length})`}
+      href="/carrito"
+      aria-label={`Carrito (${total})`}
       className="relative inline-flex items-center justify-center text-on-surface hover:opacity-60 transition-opacity duration-150"
     >
-      <Icono nombre="favorite" tamano={20} relleno={favoritos.length > 0} />
-      {favoritos.length > 0 && (
+      <Icono nombre="shopping_bag" tamano={20} relleno={total > 0} />
+      {total > 0 && (
         <span className="absolute -top-1 -right-2 min-w-4 h-4 px-[3px] rounded-full bg-primary text-on-primary font-label text-[9px] leading-4 text-center tabular-nums">
-          {favoritos.length}
+          {total}
         </span>
       )}
     </Link>
@@ -122,7 +122,7 @@ export function Encabezado({ nombreTienda }: { nombreTienda: string }) {
             <Link href="/catalogo" aria-label="Buscar" className="md:hidden inline-flex items-center justify-center text-on-surface">
               <Icono nombre="search" tamano={20} />
             </Link>
-            <BotonFavoritos />
+            <BotonCarrito />
           </div>
         </div>
 
@@ -175,8 +175,8 @@ export function Encabezado({ nombreTienda }: { nombreTienda: string }) {
                   )}
                 </Link>
               ))}
-              <Link href="/favoritos" onClick={cerrar} className="font-label text-label-lg uppercase tracking-widest text-on-surface">
-                Favoritos
+              <Link href="/carrito" onClick={cerrar} className="font-label text-label-lg uppercase tracking-widest text-on-surface">
+                Carrito
               </Link>
             </nav>
           </div>

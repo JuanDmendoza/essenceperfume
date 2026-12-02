@@ -15,8 +15,11 @@ import {
   urlCategoria,
   type SeccionInicio,
 } from "@/lib/data";
+import { obtenerPerfumes } from "@/lib/perfumes-db";
+import type { Perfume } from "@/lib/data";
 
-export default function PaginaInicio() {
+export default async function PaginaInicio() {
+  const perfumes = await obtenerPerfumes();
   const { hero, secciones, beneficios } = inicio;
 
   return (
@@ -69,7 +72,7 @@ export default function PaginaInicio() {
 
       {/* Vitrinas por categoría */}
       {secciones.map((s, i) => (
-        <Vitrina key={s.titulo} seccion={s} primera={i === 0} />
+        <Vitrina key={s.titulo} perfumes={perfumes} seccion={s} primera={i === 0} />
       ))}
 
       {/* ¿Quiénes somos? */}
@@ -175,8 +178,8 @@ export default function PaginaInicio() {
   );
 }
 
-function Vitrina({ seccion, primera }: { seccion: SeccionInicio; primera: boolean }) {
-  const lista = perfumesDeSeccion(seccion);
+function Vitrina({ perfumes, seccion, primera }: { perfumes: Perfume[]; seccion: SeccionInicio; primera: boolean }) {
+  const lista = perfumesDeSeccion(perfumes, seccion);
   if (lista.length === 0) return null;
 
   return (

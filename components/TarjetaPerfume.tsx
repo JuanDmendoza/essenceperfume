@@ -1,11 +1,6 @@
 import Link from "next/link";
-import {
-  enOferta,
-  enlaceWhatsApp,
-  mensajePedido,
-  presentacionPrincipal,
-  type Perfume,
-} from "@/lib/data";
+import { enOferta, presentacionPrincipal, type Perfume } from "@/lib/data";
+import { BotonAgregarCarrito } from "./BotonAgregarCarrito";
 import { ImagenPerfume } from "./ImagenPerfume";
 import { Precio } from "./Precio";
 
@@ -58,14 +53,11 @@ export function TarjetaPerfume({
       </div>
 
       <footer className="pt-sm md:pt-md">
-        <a
-          href={enlaceWhatsApp(mensajePedido(perfume, pr))}
-          target="_blank"
-          rel="noopener noreferrer"
+        <BotonAgregarCarrito
+          slug={perfume.slug}
+          ml={pr.ml}
           className="block w-full text-center py-sm px-xs md:px-md border border-primary bg-surface text-primary font-label text-label-sm md:text-label-md uppercase hover:bg-primary hover:text-on-primary transition-colors duration-150 ease-out"
-        >
-          Pedir por WhatsApp
-        </a>
+        />
       </footer>
     </article>
   );

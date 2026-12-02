@@ -4,25 +4,26 @@ import { notFound } from "next/navigation";
 import { GaleriaPerfume } from "@/components/GaleriaPerfume";
 import { PanelCompra } from "@/components/PanelCompra";
 import { TarjetaPerfume } from "@/components/TarjetaPerfume";
-import { enOferta, getPerfume, getRelacionados, perfumes } from "@/lib/data";
+import { enOferta, getRelacionados } from "@/lib/data";
+import { obtenerPerfume, obtenerPerfumes } from "@/lib/perfumes-db";
 
-export function generateStaticParams() {
-  return perfumes.map((p) => ({ slug: p.slug }));
+export async function generateStaticParams() {
+  return (await obtenerPerfumes()).map((p) => ({ slug: p.slug }));
 }
 
 export async function generateMetadata({ params }: PageProps<"/perfume/[slug]">): Promise<Metadata> {
   const { slug } = await params;
-  const perfume = getPerfume(slug);
+  const perfume = await obtenerPerfume(slug);
   if (!perfume) return {};
   return { title: perfume.nombre, description: perfume.descripcion };
 }
 
 export default async function PaginaPerfume({ params }: PageProps<"/perfume/[slug]">) {
   const { slug } = await params;
-  const perfume = getPerfume(slug);
+  const perfume = await obtenerPerfume(slug);
   if (!perfume) notFound();
 
-  const relacionados = getRelacionados(perfume);
+  const relacionados = getRelacionados(await obtenerPerfumes(), perfume);
   const notas = [
     { etapa: "Salida", texto: perfume.notas.salida },
     { etapa: "Corazón", texto: perfume.notas.corazon },

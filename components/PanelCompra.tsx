@@ -1,16 +1,13 @@
 "use client";
 
 import { useState } from "react";
-import { enlaceWhatsApp, mensajePedido, presentacionPrincipal, type Perfume } from "@/lib/data";
-import { useFavoritos } from "@/lib/favoritos";
-import { Icono } from "./iconos";
+import { presentacionPrincipal, type Perfume } from "@/lib/data";
+import { BotonAgregarCarrito } from "./BotonAgregarCarrito";
 import { Precio } from "./Precio";
 
 export function PanelCompra({ perfume }: { perfume: Perfume }) {
   const [ml, setMl] = useState(presentacionPrincipal(perfume).ml);
   const pr = perfume.presentaciones.find((p) => p.ml === ml) ?? perfume.presentaciones[0];
-  const { esFavorito, alternar } = useFavoritos();
-  const favorito = esFavorito(perfume.slug);
 
   return (
     <>
@@ -43,23 +40,12 @@ export function PanelCompra({ perfume }: { perfume: Perfume }) {
       </div>
 
       <div className="flex flex-col gap-sm pt-sm">
-        <a
-          href={enlaceWhatsApp(mensajePedido(perfume, pr))}
-          target="_blank"
-          rel="noopener noreferrer"
+        <BotonAgregarCarrito
+          slug={perfume.slug}
+          ml={pr.ml}
+          conEnlace
           className="w-full inline-flex items-center justify-center bg-primary text-on-primary px-xl py-md border border-primary uppercase font-label text-label-lg hover:bg-on-surface transition-colors duration-150"
-        >
-          Pedir por WhatsApp
-        </a>
-        <button
-          type="button"
-          aria-pressed={favorito}
-          onClick={() => alternar(perfume.slug)}
-          className="w-full inline-flex items-center justify-center gap-sm bg-surface text-primary px-xl py-md border border-outline-variant uppercase font-label text-label-lg hover:border-primary transition-colors duration-150"
-        >
-          <Icono nombre="favorite" relleno={favorito} />
-          {favorito ? "En tus favoritos" : "Agregar a favoritos"}
-        </button>
+        />
       </div>
     </>
   );

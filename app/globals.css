@@ -76,6 +76,11 @@
 }
 
 @layer base {
+  /* Evita que la página se pueda deslizar hacia los lados (sobre todo en celular). */
+  html,
+  body {
+    overflow-x: clip;
+  }
   body {
     @apply bg-surface text-on-surface font-body antialiased;
   }

@@ -1,4 +1,3 @@
-import perfumesJson from "@/data/perfumes.json";
 import tiendaJson from "@/data/tienda.json";
 
 export type Genero = "masculino" | "femenino" | "unisex";
@@ -23,7 +22,7 @@ export type Perfume = {
   descripcion: string;
   presentaciones: Presentacion[];
   notas: { salida: string; corazon: string; fondo: string };
-  /** Rutas dentro de /public, p. ej. "/imagenes/club-de-nuit-1.jpg" */
+  /** Links de Cloudinary. */
   imagenes: string[];
 };
 
@@ -39,12 +38,7 @@ export type SeccionInicio = {
   destacados: string[];
 };
 
-export const perfumes = perfumesJson as Perfume[];
 export const tienda: Tienda = tiendaJson;
-
-export function getPerfume(slug: string) {
-  return perfumes.find((p) => p.slug === slug);
-}
 
 export function cumpleCategoria(p: Perfume, categoria: string) {
   if (!categoria) return true;
@@ -57,9 +51,11 @@ export function urlCategoria(categoria: string) {
   return categoria ? `/catalogo?categoria=${categoria}` : "/catalogo";
 }
 
-export function perfumesDeSeccion(seccion: SeccionInicio, cantidad = 3) {
+export function perfumesDeSeccion(perfumes: Perfume[], seccion: SeccionInicio, cantidad = 3) {
   if (seccion.destacados.length > 0) {
-    return seccion.destacados.map(getPerfume).filter((p): p is Perfume => Boolean(p));
+    return seccion.destacados
+      .map((slug) => perfumes.find((p) => p.slug === slug))
+      .filter((p): p is Perfume => Boolean(p));
   }
   return perfumes
     .filter((p) => cumpleCategoria(p, seccion.categoria))
@@ -75,7 +71,7 @@ export function embedMapa(busqueda: string) {
   return `https://maps.google.com/maps?q=${encodeURIComponent(busqueda)}&z=16&output=embed`;
 }
 
-export function getRelacionados(perfume: Perfume, cantidad = 4) {
+export function getRelacionados(perfumes: Perfume[], perfume: Perfume, cantidad = 4) {
   const puntaje = (p: Perfume) =>
     (p.genero === perfume.genero ? 2 : 0) +
     p.etiquetas.filter((e) => perfume.etiquetas.includes(e)).length;
@@ -107,6 +103,21 @@ export function enlaceWhatsApp(mensaje: string) {
   return `https://wa.me/${tienda.whatsapp}?text=${encodeURIComponent(mensaje)}`;
 }
 
-export function mensajePedido(p: Perfume, pr: Presentacion) {
-  return `Hola, quiero pedir ${p.marca} ${p.nombre} de ${pr.ml} ML (${formatoPrecio(precioFinal(pr))}).`;
+
+export type LineaPedido = { perfume: Perfume; presentacion: Presentacion; cantidad: number };
+
+export function totalPedido(lineas: LineaPedido[]) {
+  return lineas.reduce((s, l) => s + precioFinal(l.presentacion) * l.cantidad, 0);
+}
+
+export function mensajeCarrito(lineas: LineaPedido[]) {
+  const detalle = lineas
+    .map(
+      (l) =>
+        `• ${l.cantidad} x ${l.perfume.marca} ${l.perfume.nombre} ${l.presentacion.ml} ML — ${formatoPrecio(
+          precioFinal(l.presentacion) * l.cantidad,
+        )}`,
+    )
+    .join("\n");
+  return `Hola, quiero hacer este pedido:\n${detalle}\n\nTotal: ${formatoPrecio(totalPedido(lineas))}`;
 }

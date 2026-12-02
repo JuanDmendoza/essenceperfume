@@ -1,9 +1,10 @@
 import Link from "next/link";
 import { Suspense } from "react";
 import { Catalogo } from "@/components/Catalogo";
-import { perfumes } from "@/lib/data";
+import { obtenerPerfumes } from "@/lib/perfumes-db";
 
-export default function PaginaCatalogo() {
+export default async function PaginaCatalogo() {
+  const perfumes = await obtenerPerfumes();
   return (
     <main className="flex-1 w-full max-w-[1320px] mx-auto px-md py-lg md:px-xl md:py-2xl">
       <div className="mb-md md:mb-xl">
