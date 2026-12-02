@@ -17,7 +17,7 @@ export function TarjetaPerfume({
   const href = `/perfume/${perfume.slug}`;
 
   return (
-    <article className="flex flex-col h-full bg-surface group">
+    <article className="relative flex flex-col h-full bg-surface group">
       <Link href={href} className="relative block aspect-[3/4] w-full bg-surface-card overflow-hidden mb-sm md:mb-md">
         {enOferta(perfume) && (
           <span className="absolute top-xs left-xs md:top-sm md:left-sm z-10 bg-primary text-on-primary px-sm py-0 md:py-xs font-label text-label-sm uppercase">
