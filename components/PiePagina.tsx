@@ -42,7 +42,7 @@ export function PiePagina({ tienda }: { tienda: Tienda }) {
 
       <div className="border-t border-outline-variant">
         <p className="max-w-[1320px] mx-auto px-md py-md md:px-xl font-body text-label-sm text-on-surface-variant text-center md:text-left">
-          © 2026 {tienda.nombre}. Todos los derechos reservados.
+          © 2026 {tienda.nombre} · Michell Nuñez. Todos los derechos reservados.
         </p>
       </div>
     </footer>
