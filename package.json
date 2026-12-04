@@ -2,7 +2,7 @@
   "name": "essenceperfume",
   "version": "0.1.0",
   "private": true,
-  "license": "MIT",
+  "license": "UNLICENSED",
   "author": "Michell Nuñez",
   "scripts": {
     "dev": "next dev",
